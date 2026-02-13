@@ -1,0 +1,138 @@
+:root {
+  --gr: #74c69d;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--gr);
+  height: 100px;
+  padding: 4rem;
+}
+a {
+  display: flex;
+  text-decoration: none;
+  color: #fff;
+  gap: 30px;
+}
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.hamburger {
+  display: none;
+}
+h5 {
+  font-family: Work Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: 5px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--gr);
+}
+h1 {
+  font-family: Crimson Text;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 125%;
+  letter-spacing: 0px;
+  text-align: center;
+}
+p {
+  font-family: Work Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 125%;
+  letter-spacing: 0px;
+  text-align: center;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  place-items: center;
+  margin: 9rem;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button {
+  background-color: black;
+  color: #fff;
+  width: 170px;
+  height: 48px;
+  padding-top: 13px;
+  padding-bottom: 13px;
+  padding-left: 30px;
+  padding-right: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  margin: 30px;
+}
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--gr);
+  padding: 2rem;
+  width: 100%;
+}
+
+.foot p {
+  color: #fff;
+}
+@media (max-width: 1200px) {
+  .cards {
+    gap: 10px;
+    margin: 2rem;
+  }
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+}
+.card {
+  width: 100%;
+}
+@media (max-width: 1150px) {
+  .cards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  a {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .card img {
+    width: 100%;
+    margin: 0.5rem;
+  }
+  footer {
+    flex-wrap: wrap;
+  }
+}
